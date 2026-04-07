@@ -18,7 +18,7 @@ The application allows users to manage books efficiently through a menu-driven i
 - OOP (Object-Oriented Programming)
 - Java Collections Framework (ArrayList)
 
-## 🏗 Project Structure
+## Project Structure
 
 library-management-system  
 │  
